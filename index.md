@@ -5,7 +5,7 @@ layout: homepage
 ## About me
 {: #about-me}
 
-I am an undergraduate student at Beihang University and an incoming Ph.D. student at the School of Software, Tsinghua University. My research interests mainly focus on **AI Agent**, **LLM Evaluation**, and **Software Engineering for/with AI**.
+I am an undergraduate student at Beihang University and an incoming Ph.D. student at the School of Software, Tsinghua University. My research interests mainly focus on **Trustworthy AI** and **Software Engineering for/with AI**.
 
 {% include education.html %}
 
