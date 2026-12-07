@@ -1,5 +1,11 @@
-# Optional icon: local SVG or PNG path; omit or use "" to hide it.
+# Optional icon: local SVG, PNG, or JPEG path; omit or use "" to hide it.
 # Newest entries first. Description is optional and supports Markdown.
+- title: "Shen Yuan Medal Nomination Award"
+  icon: "/assets/icons/shen-yuan-medal.jpg"
+  organization: "Beihang University"
+  year: "Nov. 19, 2026"
+  description: "Nomination award for Beihang University's highest student honor."
+
 - title: "National Scholarship (China)"
   icon: "/assets/icons/national-scholarship.svg"
   organization: "Central People's Government of the People's Republic of China"

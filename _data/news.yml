@@ -1,11 +1,9 @@
 # Newest entries first. Text supports Markdown, including links.
+- date: "Nov. 19, 2026"
+  text: >-
+    I received a nomination award for the Shen Yuan Medal,
+    Beihang University's highest student honor!
+
 - date: "Oct. 11, 2026"
   text: >-
     I received the National Scholarship for the 2025–2026 academic year!
-
-- date: "Sep. 29, 2026"
-  text: >-
-    Can mutation testing help us build better rubrics for LLM evaluation?
-    We explore this in our new preprint,
-    [Mubric: Mutation Testing-Guided Rubric Generation for LLM Evaluation](https://arxiv.org/abs/2609.37322).
-    Check it out on arXiv!

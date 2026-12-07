@@ -30,6 +30,17 @@ their source geometry, proportions, and colors.
 - Used beside the overall-assessment ranking entry. The existing 28px icon box and first-line alignment apply unchanged.
 - Rights: institutional identity artwork belonging to its rights holder. No open license is asserted; the project's MIT license does not cover this mark.
 
+## Shen Yuan Medal — `shen-yuan-medal.jpg`
+
+- Retrieved and checked on 2026-12-07.
+- Official publisher: Beihang University's verified institutional account on The Paper, [海棠芬芳，你是否也在思念他？](https://m.thepaper.cn/baijiahao_17847508), published 28 April 2022. The page identifies the publisher as “政务：北京航空航天大学” and credits “航小萱® 北京航空航天大学”. The standalone red seal appears immediately after the paragraph naming the Shen Yuan Medal.
+- Original file: [640×950 JPEG on The Paper's image CDN](https://imagepphcloud.thepaper.cn/pph/image/192/184/527.jpg). This is an official-account publication hosted on a third-party platform, not a university-hosted download or an official vector specification.
+- Cross-check: [Beihang News — first Shen Yuan Medal review meeting](https://news.buaa.edu.cn/info/1002/23952.htm) shows the same seal on the stage and handheld signs in its [event photograph](https://news.buaa.edu.cn/__local/F/CD/95/1B8BFA7072BEEB74EE3B26B10B4_517BD858_2B433.jpg?e=.jpg).
+- Copied byte-for-byte, retaining the white background, red artwork, and original proportions. No cropping, tracing, recoloring, background removal, or AI reconstruction. No verifiable official SVG or transparent PNG was located.
+- SHA-256: `cf03eb69aa8bb434a72a70931fbf6d8b685d28584bf505d220d75a41e5b495e2`.
+- Used to identify the award beside the **Nomination Award** entry. This is the award's publicity mark, not a separate nomination-award logo; the text distinguishes the nomination award from the medal itself. The existing 28px icon box and first-line alignment are unchanged.
+- Rights: artwork belongs to its rights holder. No open license or university endorsement is asserted; the project's MIT license does not cover this image.
+
 ## National Emblem of the PRC — `national-scholarship.svg`
 
 - File description and rights statement: [Wikimedia Commons: 中華人民共和國國徽.svg](https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E5%9C%8B%E5%BE%BD.svg).
